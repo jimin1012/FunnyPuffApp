@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Funny Puff</string>
+    <string name="title_funny_puff">Funny Puff</string>
+    <string name="subtitle_hold">Tap for a random puff. Hold for the big blast.</string>
+    <string name="sticker_hold_big">HOLD FOR BIG</string>
+    <string name="button_label">PFFFT!</string>
+</resources>

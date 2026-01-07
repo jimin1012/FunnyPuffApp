@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">搞笑噗噗</string>
+    <string name="title_funny_puff">搞笑噗噗</string>
+    <string name="subtitle_hold">轻点随机小屁。长按放大屁。</string>
+    <string name="sticker_hold_big">长按放大</string>
+    <string name="button_label">噗～!</string>
+</resources>

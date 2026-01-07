@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">퍼니 퍼프</string>
+    <string name="title_funny_puff">퍼니 퍼프</string>
+    <string name="subtitle_hold">랜덤 방구는 탭! 큰 방구는 길게 눌러요.</string>
+    <string name="sticker_hold_big">길게 눌러요</string>
+    <string name="button_label">뿡!</string>
+</resources>
